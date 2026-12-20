@@ -1,0 +1,39 @@
+{
+  "" : {
+    "diagnostics" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/MyApp-primary.dia",
+    "emit-module-dependencies" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/MyApp-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/MyApp-primary-emit-module.dia",
+    "pch" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/MyApp-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/MyApp-primary.swiftdeps"
+  },
+  "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/MyApp/ContentView.swift" : {
+    "const-values" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/ContentView.d",
+    "diagnostics" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/ContentView.dia",
+    "index-unit-output-path" : "/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/ContentView.o",
+    "llvm-bc" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/ContentView.bc",
+    "object" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/ContentView.o",
+    "swift-dependencies" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/ContentView~partial.swiftmodule"
+  },
+  "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/MyApp/MyApp.swift" : {
+    "const-values" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/MyApp.swiftconstvalues",
+    "dependencies" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/MyApp.d",
+    "diagnostics" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/MyApp.dia",
+    "index-unit-output-path" : "/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/MyApp.o",
+    "llvm-bc" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/MyApp.bc",
+    "object" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/MyApp.o",
+    "swift-dependencies" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/MyApp.swiftdeps",
+    "swiftmodule" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/MyApp~partial.swiftmodule"
+  },
+  "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/leolee/Library/Developer/Xcode/UntitledProjects/Untitled Project/build/Untitled Project.build/Debug-iphonesimulator/MyApp.build/Objects-normal/x86_64/GeneratedAssetSymbols~partial.swiftmodule"
+  }
+}
